@@ -4,7 +4,9 @@ By Scott Duncan. Reach me on LinkedIn here: https://www.linkedin.com/in/s-r-dunc
 
 A list of public datasets for testing AI on chemical manufacturing problems. Companies closely guard their process data and drawings, so most people looking for something to test against come up empty. This repo provides easy access to public sets worth using.
 
-Two sections: **P&IDs** contain actual piping & instrumentation diagrams from real permitted facilities. **Time series** are process datasets for fault detection, anomaly detection, and soft sensor work.
+Two sections: 
+1. **P&IDs** contain actual piping & instrumentation diagrams from real permitted facilities. 
+2. **Time series** are process datasets for fault detection, anomaly detection, and soft sensor work.
 
 Inspired by [awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets).
 
