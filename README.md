@@ -34,14 +34,14 @@ Every one of these is a water treatment facility, which is not a coincidence. If
 
 A collection of both real and simulated time-series datasets for a variety of chemical processes.
 
-| Dataset | Source | Process | Size | Terms | Strengths | Link to Research Paper |
-|---|---|---|---|---|---|---|
-| [Tennessee Eastman Process](https://www.kaggle.com/datasets/afrniomelo/tep-csv) | Simulated data | Reactor, separator, stripper | 1.8 GB | Public domain dedication (stated in the Kaggle user agreement) | The standard fault detection benchmark, so results are comparable to everyone else's | [Downs & Vogel](https://users.abo.fi/khaggblo/RS/Downs.pdf) |
-| [NOBOOM](https://www.kaggle.com/datasets/faebs94/noboom-anomaly-detection-in-chemical-processes) | Real data (lab, pilot, industrial) | Distillation, batch and continuous | 295 MB | CC BY 4.0 | Real labeled process data across three plant scales, including one BASF industrial process | [OpenReview](https://openreview.net/pdf?id=qiLboR0ocm) |
-| [Coal-Fired Industrial Boiler](https://www.kaggle.com/datasets/nikitamanaenkov/time-series-of-industrial-boiler-operations) | Real data | Coal-fired boiler, chemical plant | 11 MB | CC BY 4.0 | Real plant data at 5 second resolution, small enough to prototype against quickly | [ResearchGate](https://www.researchgate.net/publication/391460709_A_long-tailed_distribution_time-series_dataset_in_boiler_equipment) |
-| [IndPenSim](http://www.industrialpenicillinsimulation.com/) | Simulated data, validated against real plant | 100,000 L penicillin fermentation | 207 MB simulator, 480 MB for the [100-batch dataset](http://dx.doi.org/10.17632/pdnjz7zz5x.1) | CC BY 4.0 (100-batch dataset); simulator is a free download | Batch data with Raman spectroscopy, useful for soft sensors and bioprocess modeling | [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0098135424004095) |
+| Dataset | Source | Process | Size | Strengths | Link to Research Paper |
+|---|---|---|---|---|---|
+| [Tennessee Eastman Process](https://www.kaggle.com/datasets/afrniomelo/tep-csv) | Simulated data | Reactor, separator, stripper | 1.8 GB | The standard fault detection benchmark, so results are comparable to everyone else's | [Downs & Vogel](https://users.abo.fi/khaggblo/RS/Downs.pdf) |
+| [NOBOOM](https://www.kaggle.com/datasets/faebs94/noboom-anomaly-detection-in-chemical-processes) | Real data (lab, pilot, industrial) | Distillation, batch and continuous | 295 MB | Real labeled process data across three plant scales, including one BASF industrial process | [OpenReview](https://openreview.net/pdf?id=qiLboR0ocm) |
+| [Coal-Fired Industrial Boiler](https://www.kaggle.com/datasets/nikitamanaenkov/time-series-of-industrial-boiler-operations) | Real data | Coal-fired boiler, chemical plant | 11 MB | Real plant data at 5 second resolution, small enough to prototype against quickly | [ResearchGate](https://www.researchgate.net/publication/391460709_A_long-tailed_distribution_time-series_dataset_in_boiler_equipment) |
+| [IndPenSim](http://www.industrialpenicillinsimulation.com/) | Simulated data, validated against real plant | 100,000 L penicillin fermentation | 207 MB simulator, 480 MB for the [100-batch dataset](http://dx.doi.org/10.17632/pdnjz7zz5x.1) | Batch data with Raman spectroscopy, useful for soft sensors and bioprocess modeling | [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0098135424004095) |
 
-The three Kaggle sets need a free Kaggle account to download, but no license agreement beyond the terms listed above.
+The three Kaggle sets need a free Kaggle account to download, but no license agreement.
 
 ---
 
@@ -53,4 +53,4 @@ Found a dead link? These are mostly PDFs on government servers and they move. [R
 
 ## License
 
-The datasets linked here are owned by their respective sources and carry their own terms, listed per row in the tables above. This repo only collects the links and descriptions, which are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [LICENSE](LICENSE).
+The datasets linked here are owned by their respective sources and carry their own terms. This repo only collects the links and descriptions, which are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [LICENSE](LICENSE).
