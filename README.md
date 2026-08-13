@@ -2,7 +2,7 @@
 
 By Scott Duncan. Reach me on LinkedIn here: https://www.linkedin.com/in/s-r-duncan/
 
-A list of public datasets for testing AI on chemical manufacturing problems. Companies closely guard their process data and drawings, so most people looking for something to test against come up empty. This repo provides easy access to public sets worth using.
+Chemical manufacturing data is notoriously difficult to find because companies rarely make process data or engineering drawings public. This repository brings together useful, publicly accessible datasets for developing and testing AI, analytics, and engineering applications.
 
 Two sections: 
 1. **P&IDs**: actual piping & instrumentation diagrams from real permitted facilities. 
