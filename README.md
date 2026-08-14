@@ -19,7 +19,7 @@ Every one of these is a water treatment facility, which is not a coincidence. If
 
 | Dataset | Facility | Page #'s containing P&IDs | Format | Size | Other info in document |
 |---|---|---|---|---|---|
-| [Haile Gold Mine CWTP](https://des.sc.gov/sites/des/files/media/document/BOW_HGM_ContactWWTreatmentUpgrade.pdf) | Gold mine contact water treatment in South Carolina | 47–60 | Digital PDF | 13 MB | Process flow diagram, permit application, design basis narrative |
+| [Haile Gold Mine CWTP](https://des.sc.gov/sites/des/files/media/document/BOW_HGM_ContactWWTreatmentUpgrade.pdf) | Gold mine contact water treatment in South Carolina | 47–60 | Digital PDF | 13 MB | Process flow diagram, permit application, design basis narrative, safety datasheets |
 | [Pahala WWTP](https://www.epa.gov/system/files/documents/2021-08/pahala-wwtp-design-build-drawings-2021-07-23.pdf) | Municipal wastewater treatment plant in Hawaii | 9–25 | Digital PDF | 7 MB | Legend, abbreviation and symbol sheets, process schematic, site and civil plans |
 | [Virden WWTF](https://www.gov.mb.ca/sd/eal/registries/5697virden/2019-04-26_5697_00_phase_2_p_and_i_drwngs.pdf) | Municipal wastewater treatment plant in Manitoba, Canada | 5–14 | Scanned images | 3 MB | Drawing set only |
 | [Salina WWTP BDR](https://www.salina-ks.gov/media/utilities/Document%20Library/Salina_WWTP_Improvement_Project_BDR_Report_Final_051121%20%281%29.pdf) | Municipal wastewater treatment plant in Kansas | 114, 117, 119, 121, 126, 127, 132, 134 | Digital PDF, mixed text layer | 33 MB | Full basis of design report, electrical diagrams, existing plant condition assessment, alternatives evaluation, cost estimates |
