@@ -1,12 +1,12 @@
 # Public Chemical Manufacturing Datasets
 
-By Scott Duncan. Reach me on LinkedIn here: https://www.linkedin.com/in/s-r-duncan/
+By Scott Duncan. Reach me on LinkedIn here: https://www.linkedin.com/in/scottduncanai/
 
 Chemical manufacturing data is notoriously difficult to find because companies rarely make process data or engineering drawings public. This repository brings together useful, publicly accessible datasets for developing and testing AI, analytics, and engineering applications.
 
 Two sections: 
 1. **P&IDs**: actual piping & instrumentation diagrams from real permitted facilities. 
-2. **Time series**: process datasets for fault detection, anomaly detection, and soft sensor work.
+2. **Time series**: process datasets for fault detection, anomaly detection, root cause analysis, and soft sensor work.
 
 Inspired by [awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets).
 
@@ -42,6 +42,7 @@ A collection of both real and simulated time-series datasets for a variety of ch
 | [NOBOOM](https://www.kaggle.com/datasets/faebs94/noboom-anomaly-detection-in-chemical-processes) | Real data (lab, pilot, industrial) | Distillation, batch and continuous | 295 MB | Real labeled process data across three plant scales, including one BASF industrial process | [OpenReview](https://openreview.net/pdf?id=qiLboR0ocm) |
 | [Coal-Fired Industrial Boiler](https://www.kaggle.com/datasets/nikitamanaenkov/time-series-of-industrial-boiler-operations) | Real data | Coal-fired boiler, chemical plant | 11 MB | Real plant data at 5 second resolution, small enough to prototype against quickly | [ResearchGate](https://www.researchgate.net/publication/391460709_A_long-tailed_distribution_time-series_dataset_in_boiler_equipment) |
 | [IndPenSim](http://www.industrialpenicillinsimulation.com/) | Simulated data, validated against real plant | 100,000 L penicillin fermentation | 207 MB simulator, 480 MB for the [100-batch dataset](http://dx.doi.org/10.17632/pdnjz7zz5x.1) | Batch data with Raman spectroscopy, useful for soft sensors and bioprocess modeling | [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0098135424004095) |
+| [HistorianRCA](https://github.com/ScottDuncanAI/HistorianRCA) | Simulated data | Steam-heated agitated hold tank with cascade temperature and level control | 57 MB | A root cause analysis benchmark: 90 days of historian data with hidden faults to diagnose, deliberate distractors and a withheld answer key. Behaves like a real historian, with compression, communication outages, stuck readings and calibration drift | None. The [process description](https://github.com/ScottDuncanAI/HistorianRCA/blob/main/PROCESS_DESCRIPTION.md) documents the unit and its physics |
 
 The three Kaggle sets need a free Kaggle account to download, but no license agreement.
 
